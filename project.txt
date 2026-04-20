@@ -1,0 +1,2 @@
+chronic kidney disese prediction
+fake news prediction system
